@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+- All school records are read and changed through `useSchool()` in `src/lib/school/store.tsx`, so pages stay in step and a real data source can replace the sample data in one place.
+- Totals and rates are derived in `src/lib/school/stats.ts`, never stored or typed into pages, so every screen shows the same number.
